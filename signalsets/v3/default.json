@@ -1276,7 +1276,7 @@
   ]},
 { "hdr": "7E7", "rax": "7EF", "dbg": true, "cmd": {"22": "1077"}, "freq": 1,
   "signals": [
-    {"id": "SUBARU_12V_ENGINE_RESTART_BAT_SOC", "path": "Battery", "fmt": { "len": 8, "max": 100, "mul": 127.5, "div": 255, "unit": "percent" }, "name": "12V engine restart battery soc"}
+    {"id": "SUBARU_12V_ENGINE_RESTART_BAT_SOC", "path": "Battery", "fmt": { "len": 8, "max": 100, "mul": 127.5, "div": 255, "unit": "percent" }, "name": "12V engine restart battery soc", "suggestedMetric": "starterBatteryStateOfCharge"}
   ]},
 { "hdr": "7E7", "rax": "7EF", "dbg": true, "cmd": {"22": "1079"}, "freq": 1,
   "signals": [
